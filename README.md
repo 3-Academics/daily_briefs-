@@ -8,9 +8,9 @@ A clean, honest home for our daily technology and quantum briefings, maintained 
 - **Mrityunjay Ghosh** ([@mrityunjayghosh](https://github.com/mrityunjayghosh)) — Organization Owner & Contributor
 
 ## Folder Structure
-- index.html — Simple landing page linking to the latest daily brief.
-- riefs/ — One standalone HTML file per day (quantum-brief-YYYY-MM-DD.html).
-- CONTRIBUTING.md — Quick 4-step guide for adding a new brief.
+- `index.html` — Simple landing page linking to the latest daily brief.
+- `briefs/` — One standalone HTML file per day (`quantum-brief-YYYY-MM-DD.html`).
+- `CONTRIBUTING.md` — Quick 4-step guide for adding a new brief.
 
 ## Verify Facts Before Posting
 Every brief must follow one simple rule: **verify before you publish.**
@@ -20,7 +20,7 @@ Every brief must follow one simple rule: **verify before you publish.**
 
 ## Daily Publish Checklist
 - Verify every key claim and collect official source URLs.
-- Save the new file as riefs/quantum-brief-YYYY-MM-DD.html with team credits and sources.
-- Add the new brief link at the top of index.html.
-- Open index.html and the new brief in a browser to check layout and links.
-- Commit, push to 3-Academics, and share the summary on LinkedIn.
+- Save the new file as `briefs/quantum-brief-YYYY-MM-DD.html` with team credits and sources.
+- Add the new brief link at the top of `index.html`.
+- Open `index.html` and the new brief in a browser to check layout and links.
+- Commit, push to `3-Academics`, and share the summary on LinkedIn.
