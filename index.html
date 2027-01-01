@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3-Academics | Daily Briefs</title>
+  <style>
+    :root {
+      --bg: #f8f9fa;
+      --surface: #ffffff;
+      --ink: #1a1d20;
+      --muted: #525b64;
+      --accent: #0f4c81;
+      --border: #dfe4e8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--ink);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 2.25rem 2.5rem;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+    }
+    .eyebrow {
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      margin-bottom: 0.4rem;
+    }
+    h1 { font-size: 1.85rem; line-height: 1.25; margin-bottom: 0.5rem; }
+    .subtitle { color: var(--muted); font-size: 1rem; }
+    .brief-list { list-style: none; display: grid; gap: 1rem; }
+    .brief-item {
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: 6px;
+      padding: 1rem 1.25rem;
+    }
+    .brief-item a {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .brief-item a:hover { text-decoration: underline; }
+    .brief-meta { font-size: 0.88rem; color: var(--muted); margin-top: 0.25rem; }
+    footer {
+      margin-top: 2rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="eyebrow">3-Academics</p>
+      <h1>Daily Briefs</h1>
+      <p class="subtitle">Clean, fact-checked daily briefings on quantum computing, cybersecurity, and emerging technology.</p>
+    </header>
+
+    <section aria-label="Latest briefs">
+      <ul class="brief-list">
+        <li class="brief-item">
+          <a href="briefs/quantum-brief-2027-01-01.html">The quantum brief: January 1, 2027</a>
+          <p class="brief-meta">Post-quantum cryptography procurement milestone (CNSA 2.0) &amp; ecosystem takeaways.</p>
+        </li>
+      </ul>
+    </section>
+
+    <footer>
+      <span>3-Academics (Nivedita Dey, Ripon Saha, Mrityunjay Ghosh)</span>
+      <a href="https://github.com/3-Academics" style="color: var(--accent);">GitHub Org</a>
+    </footer>
+  </main>
+</body>
+</html>
