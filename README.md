@@ -3,8 +3,8 @@
 A clean, honest home for our daily technology and quantum briefings, maintained by the **3-Academics** team.
 
 ## Team & Credits
-- **Nivedita Dey** ([@deynivedita](https://github.com/deynivedita)) — Content & LinkedIn Briefings
-- **Ripon Saha** ([@riponsaha357-code](https://github.com/riponsaha357-code)) — Engineering, HTML & Repo Maintenance
+- **Nivedita Dey** ([@deynivedita](https://github.com/deynivedita)) — Research, Editorial & LinkedIn Briefings
+- **Ripon Saha** ([@riponsaha357-code](https://github.com/riponsaha357-code)) — Web Engineering, HTML/CSS & Repo Maintenance
 - **Mrityunjay Ghosh** ([@mrityunjayghosh](https://github.com/mrityunjayghosh)) — Organization Owner & Contributor
 
 ## Folder Structure
